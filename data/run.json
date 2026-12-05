@@ -1,13 +1,31 @@
 {
-  "generated": "2026-12-04T20:53:24.560633+00:00",
-  "posts_checked_24h": 0,
-  "active_accounts": [],
-  "quiet_accounts": [
-    "aarontheloco",
-    "dkdynamite1",
-    "playday.one",
-    "venturebeat"
+  "generated": "2026-12-05T13:00:51.228531+00:00",
+  "posts_checked_24h": 89,
+  "active_accounts": [
+    "boardroom",
+    "brgaming",
+    "culturecrave",
+    "dexerto",
+    "gameinformermagazine",
+    "gamerantofficial",
+    "gamespot",
+    "houseofhighlights",
+    "igndotcom",
+    "kotakudotcom",
+    "pcgamer_mag",
+    "polygondotcom",
+    "screenrant",
+    "theignstore"
   ],
-  "new_posts": 0,
+  "quiet_accounts": [
+    "destructoid_official",
+    "dkdynamite1",
+    "insidergaming_ig",
+    "playday.one",
+    "therealgamingtrend",
+    "venturebeat",
+    "windowscentral"
+  ],
+  "new_posts": 5,
   "demo": false
 }
