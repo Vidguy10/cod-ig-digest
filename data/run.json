@@ -1,12 +1,15 @@
 {
-  "generated": "2026-12-06T20:34:37.231841+00:00",
-  "posts_checked_24h": 21,
+  "generated": "2026-12-07T13:00:36.001040+00:00",
+  "posts_checked_24h": 42,
   "active_accounts": [
     "boardroom",
+    "brgaming",
+    "culturecrave",
     "dexerto",
+    "gameinformermagazine",
     "gamerantofficial",
-    "houseofhighlights",
     "igndotcom",
+    "kotakudotcom",
     "pcgamer_mag",
     "screenrant"
   ],
@@ -20,6 +23,6 @@
     "venturebeat",
     "windowscentral"
   ],
-  "new_posts": 0,
+  "new_posts": 1,
   "demo": false
 }
