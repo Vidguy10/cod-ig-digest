@@ -1,21 +1,14 @@
 {
-  "generated": "2026-12-08T13:03:16.250942+00:00",
-  "posts_checked_24h": 80,
+  "generated": "2026-12-08T23:35:17.773042+00:00",
+  "posts_checked_24h": 17,
   "active_accounts": [
     "boardroom",
-    "brgaming",
     "culturecrave",
     "dexerto",
     "dkdynamite1",
-    "gameinformermagazine",
     "gamerantofficial",
-    "gamespot",
-    "getfandom",
-    "houseofhighlights",
     "igndotcom",
     "kotakudotcom",
-    "pcgamer_mag",
-    "polygondotcom",
     "screenrant"
   ],
   "quiet_accounts": [
@@ -27,6 +20,6 @@
     "venturebeat",
     "windowscentral"
   ],
-  "new_posts": 1,
+  "new_posts": 0,
   "demo": false
 }
