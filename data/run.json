@@ -1,15 +1,29 @@
 {
-  "generated": "2026-12-13T04:30:36.560116+00:00",
-  "posts_checked_24h": 2,
+  "generated": "2026-12-13T13:01:15.007316+00:00",
+  "posts_checked_24h": 45,
   "active_accounts": [
+    "boardroom",
+    "br_cfb",
+    "brgaming",
+    "culturecrave",
+    "dexerto",
+    "gameinformermagazine",
     "gamerantofficial",
+    "gamespot",
+    "houseofhighlights",
+    "igndotcom",
+    "kotakudotcom",
+    "pcgamer_mag",
+    "polygondotcom",
     "screenrant"
   ],
   "quiet_accounts": [
     "aarontheloco",
     "destructoid_official",
     "dkdynamite1",
+    "insidergaming_ig",
     "playday.one",
+    "therealgamingtrend",
     "venturebeat"
   ],
   "new_posts": 0,
