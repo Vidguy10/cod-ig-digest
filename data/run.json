@@ -1,23 +1,9 @@
 {
-  "generated": "2026-12-12T13:03:25.346438+00:00",
-  "posts_checked_24h": 91,
+  "generated": "2026-12-13T04:30:36.560116+00:00",
+  "posts_checked_24h": 2,
   "active_accounts": [
-    "boardroom",
-    "bostonbluecbs",
-    "brgaming",
-    "chiquitabanana",
-    "culturecrave",
-    "dexerto",
-    "gameinformermagazine",
     "gamerantofficial",
-    "gamespot",
-    "houseofhighlights",
-    "igndotcom",
-    "kotakudotcom",
-    "pcgamer_mag",
-    "polygondotcom",
-    "screenrant",
-    "windowscentral"
+    "screenrant"
   ],
   "quiet_accounts": [
     "aarontheloco",
@@ -26,6 +12,6 @@
     "playday.one",
     "venturebeat"
   ],
-  "new_posts": 1,
+  "new_posts": 0,
   "demo": false
 }
