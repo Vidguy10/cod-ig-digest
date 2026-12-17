@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:06:24.906713+00:00",
-  "posts_checked_24h": 53,
+  "generated": "2026-12-17T13:00:56.607850+00:00",
+  "posts_checked_24h": 109,
   "active_accounts": [
     "boardroom",
     "brgaming",
@@ -8,13 +8,13 @@
     "dexerto",
     "gameinformermagazine",
     "gamerantofficial",
-    "houseofhighlights",
+    "gamespot",
     "igndotcom",
     "kotakudotcom",
     "pcgamer_mag",
     "polygondotcom",
     "screenrant",
-    "windowscentral"
+    "therealgamingtrend"
   ],
   "quiet_accounts": [
     "aarontheloco",
@@ -22,9 +22,8 @@
     "dkdynamite1",
     "insidergaming_ig",
     "playday.one",
-    "therealgamingtrend",
     "venturebeat"
   ],
-  "new_posts": 0,
+  "new_posts": 2,
   "demo": false
 }
